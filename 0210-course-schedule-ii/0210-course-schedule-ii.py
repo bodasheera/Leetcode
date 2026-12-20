@@ -41,13 +41,8 @@ class Solution:
 
         for node in adj:
             if visited[node] == 0:
-                dfs(node)
-
-        print(path)
-
-        for flag in path:
-            if flag != 0:
-                return []
+                if dfs(node):
+                    return []
 
 
         return list(q)
